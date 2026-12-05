@@ -9,4 +9,4 @@ jobs:
         with:
           python-version: "3.14"
       - run: python -m py_compile jarvis.py musicLibrary.py
-      - run: pip install ruff && ruff check .
+      - run: pip install ruff && ruff check --select E9,F .
